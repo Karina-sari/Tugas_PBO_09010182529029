@@ -14,7 +14,15 @@ public class Tugas_4_1 {
      * @param args the command line arguments
      */
     public static void main(String[] args) {
-        // TODO code application logic here
+        int number = 10;
+        char letter = 'a';
+        boolean result = true;
+        String str = "hello";
+
+        System.out.println("Number = " + number);
+        System.out.println("letter = " + letter);
+        System.out.println("result = " + result);
+        System.out.println("str = " + str);
     }
     
 }

@@ -14,7 +14,22 @@ public class Tugas_7_1 {
      * @param args the command line arguments
      */
     public static void main(String[] args) {
-        // TODO code application logic here
+        String[] days = {
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+        };
+
+        int i = 0;
+
+        while (i < days.length) {
+            System.out.println(days[i]);
+            i++;
+        }
     }
     
 }
