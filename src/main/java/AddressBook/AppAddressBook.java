@@ -150,9 +150,18 @@ public class AppAddressBook extends javax.swing.JFrame {
 
         jLabel4.setText("Email");
 
+        jTextFieldNama.setText("Karina Sari");
+
         jTextAreaAlamat.setColumns(20);
         jTextAreaAlamat.setRows(5);
+        jTextAreaAlamat.setText("Jalan lunjuk Jaya");
         jScrollPane1.setViewportView(jTextAreaAlamat);
+
+        jTextFieldNoTelp.setText("082362422243");
+        jTextFieldNoTelp.addActionListener(this::jTextFieldNoTelpActionPerformed);
+
+        jTextFieldEmail.setText("karinasari1002@gmail.com");
+        jTextFieldEmail.addActionListener(this::jTextFieldEmailActionPerformed);
 
         jButtonSimpan.setText("Simpan");
         jButtonSimpan.addActionListener(this::jButtonSimpanActionPerformed);
@@ -368,6 +377,14 @@ public class AppAddressBook extends javax.swing.JFrame {
             }
         }        
     }//GEN-LAST:event_jButtonDeleteActionPerformed
+
+    private void jTextFieldNoTelpActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jTextFieldNoTelpActionPerformed
+        // TODO add your handling code here:
+    }//GEN-LAST:event_jTextFieldNoTelpActionPerformed
+
+    private void jTextFieldEmailActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jTextFieldEmailActionPerformed
+        // TODO add your handling code here:
+    }//GEN-LAST:event_jTextFieldEmailActionPerformed
 
     /**
      * @param args the command line arguments
